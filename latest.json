@@ -1,6 +1,6 @@
 {
-  "version": "1.4.0.0",
-  "installer": "https://github.com/DieRichX/MetaBalbes-Updates/releases/download/v1.4.0/MetaBalbes-Setup.exe",
-  "checksum": "https://github.com/DieRichX/MetaBalbes-Updates/releases/download/v1.4.0/MetaBalbes-Setup.exe.sha256",
-  "notes": "Новый стартовый экран и отдельные настройки. Оверлей с выбором цветов, прозрачным фоном и закреплением на экране. Бинды без колеса, редактор сценариев с 15 типами действий и остановкой по Ctrl+F12. Исправлены ошибки редактора биндов. Добавлен перенос данных предыдущей версии с сохранением исходной копии."
+  "version": "1.5.0.0",
+  "installer": "https://github.com/DieRichX/MetaBalbes-Updates/releases/download/v1.5.0/MetaBalbes-Setup.exe",
+  "checksum": "https://github.com/DieRichX/MetaBalbes-Updates/releases/download/v1.5.0/MetaBalbes-Setup.exe.sha256",
+  "notes": "Папки макросов с отдельными назначениями клавиш и общими биндами. Поиск и массовые действия. Автосохранение, резервные копии и восстановление профилей. Остановка той же клавишей, прерывание ожиданий и освобождение удерживаемых кнопок. Новый основной редактор «Студия»: папки сверху, бинды слева, действия по центру, параметры справа. Обновление остальных экранов продолжается."
 }
