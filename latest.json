@@ -1,6 +1,6 @@
 {
-  "version": "1.5.0.0",
-  "installer": "https://github.com/DieRichX/MetaBalbes-Updates/releases/download/v1.5.0/MetaBalbes-Setup.exe",
-  "checksum": "https://github.com/DieRichX/MetaBalbes-Updates/releases/download/v1.5.0/MetaBalbes-Setup.exe.sha256",
-  "notes": "Папки макросов с отдельными назначениями клавиш и общими биндами. Поиск и массовые действия. Автосохранение, резервные копии и восстановление профилей. Остановка той же клавишей, прерывание ожиданий и освобождение удерживаемых кнопок. Новый основной редактор «Студия»: папки сверху, бинды слева, действия по центру, параметры справа. Обновление остальных экранов продолжается."
+  "version": "1.6.0.0",
+  "installer": "https://github.com/DieRichX/MetaBalbes-Updates/releases/download/v1.6.0/MetaBalbes-Setup.exe",
+  "checksum": "https://github.com/DieRichX/MetaBalbes-Updates/releases/download/v1.6.0/MetaBalbes-Setup.exe.sha256",
+  "notes": "Запись клавиатуры и мыши с удержаниями, обработка записи, отмена и повтор изменений. История сценариев и корзина папок и биндов. Режим работы при удержании клавиши. Шаблоны, теги и избранное. Экспорт папок и отдельных профилей, предпросмотр импорта. Обновлённые настройки, библиотека и справка «Студии», блоки профиля и папки и таймер в оверлее."
 }
