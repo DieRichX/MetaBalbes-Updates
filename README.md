@@ -56,4 +56,4 @@ dotnet build legacy/MetaBalbes.StudioChecks/MetaBalbes.StudioChecks.csproj -c Re
 
 ## Лицензия
 
-Код проекта опубликован под [MIT](LICENSE). Базовая часть приложения восстановлена из McSkill Panel; владелец проекта подтвердил разрешение на публикацию под открытой лицензией. Сторонние библиотеки распространяются на своих условиях — см. [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+Код проекта опубликован под [MIT](LICENSE). Сторонние библиотеки распространяются на своих условиях — см. [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
