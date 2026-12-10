@@ -1,7 +1,7 @@
 {
-  "notes": "Добавлено уведомление об ошибке сохранения: можно исправить действие и повторить сохранение или отменить несохранённые правки. Упрощён редактор макроса, сохраняется вход в маркет. Добавлены обновления профилей, откат, отзывы, избранное и подборки.",
-  "checksum": "https://github.com/DieRichX/MetaBalbes-Updates/releases/download/v1.10.1/SHA256.txt",
-  "sha256": "bd6102563eae53e0912fa4175b3219c6acfc5d14f00975a4f9522d79766191ce",
-  "version": "1.10.1",
-  "installer": "https://github.com/DieRichX/MetaBalbes-Updates/releases/download/v1.10.1/MetaBalbes-Setup.exe"
+  "notes": "Профили в маркете публикуются сразу. Исправлены повторы, отмена правок и сохранение чисел. Ускорена работа с большими библиотеками.",
+  "checksum": "https://github.com/DieRichX/MetaBalbes-Updates/releases/download/v1.10.4/SHA256.txt",
+  "version": "1.10.4",
+  "sha256": "cb6400d7c12cc15a1657995547229f275f7623e8900b4ee6f5e70b368ae729a4",
+  "installer": "https://github.com/DieRichX/MetaBalbes-Updates/releases/download/v1.10.4/MetaBalbes-Setup.exe"
 }
