@@ -1,7 +1,7 @@
 {
-  "notes": "Профили в маркете публикуются сразу. Исправлены повторы, отмена правок и сохранение чисел. Ускорена работа с большими библиотеками.",
-  "checksum": "https://github.com/DieRichX/MetaBalbes-Updates/releases/download/v1.10.4/SHA256.txt",
-  "version": "1.10.4",
-  "sha256": "cb6400d7c12cc15a1657995547229f275f7623e8900b4ee6f5e70b368ae729a4",
-  "installer": "https://github.com/DieRichX/MetaBalbes-Updates/releases/download/v1.10.4/MetaBalbes-Setup.exe"
+  "installer": "https://github.com/DieRichX/MetaBalbes-Updates/releases/download/v1.10.7/MetaBalbes-Setup.exe",
+  "sha256": "25fdee454863eff3b8b0691a61946142580c432c4e6cc2d5b0ad294ca91a39da",
+  "version": "1.10.7",
+  "notes": "Колесо вернулось в боковое меню. Удаление доступно в панели выбранного макроса с подтверждением и отменой.",
+  "checksum": "https://github.com/DieRichX/MetaBalbes-Updates/releases/download/v1.10.7/SHA256.txt"
 }
