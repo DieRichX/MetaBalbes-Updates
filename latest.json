@@ -1,7 +1,8 @@
 {
-  "installer": "https://github.com/DieRichX/MetaBalbes-Updates/releases/download/v1.10.7/MetaBalbes-Setup.exe",
-  "sha256": "25fdee454863eff3b8b0691a61946142580c432c4e6cc2d5b0ad294ca91a39da",
-  "version": "1.10.7",
-  "notes": "Колесо вернулось в боковое меню. Удаление доступно в панели выбранного макроса с подтверждением и отменой.",
-  "checksum": "https://github.com/DieRichX/MetaBalbes-Updates/releases/download/v1.10.7/SHA256.txt"
+  "version": "1.10.8",
+  "installer": "https://github.com/DieRichX/MetaBalbes-Updates/releases/download/v1.10.8/MetaBalbes-Setup.exe",
+  "sha256": "b17a8097f0d47f2456e6f8416301b1fc27f15b00f1800bab4ed79e7a6ab8974b",
+  "deltaSha256": "c646af8cf748875346207d966a1bd3c4023e382f9cb6accbad7d149f458b7eb2",
+  "checksum": "https://github.com/DieRichX/MetaBalbes-Updates/releases/download/v1.10.8/SHA256.txt",
+  "notes": "Фоновый ввод после Alt+Tab. Поддерживаются одновременные нажатия, 140 клавиш, пять кнопок мыши и обе оси прокрутки. Добавлены шаблон удержания клавиш и защита набора текста в другом окне. Обновление из уведомления доступно в открытом профиле."
 }
